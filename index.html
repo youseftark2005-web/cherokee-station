@@ -146,7 +146,7 @@ html.intro{overflow:hidden}html.intro main *{animation-play-state:paused!importa
 #snd svg{width:18px;height:18px;overflow:visible}#snd .x{opacity:1}#snd.on .x{opacity:0}#snd:not(.on) .n{opacity:.6}
 #snd.on .n{animation:nt 1.15s ease-in-out infinite alternate;transform-origin:50% 100%}@keyframes nt{from{transform:rotate(-9deg)}to{transform:rotate(9deg) translateY(-1px)}}
 /* christmas night */
-#sky{position:absolute;left:0;width:100%;pointer-events:none}#sky{bottom:0;height:min(48vh,380px);transition:opacity .4s}html.mo #sky{opacity:.17}html.mo #stars{opacity:.35}
+#sky{position:absolute;left:0;width:100%;pointer-events:none}#sky{bottom:0;height:min(48vh,380px);transition:opacity .4s;-webkit-mask-image:linear-gradient(transparent,#000 26%);mask-image:linear-gradient(transparent,#000 26%)}html.mo #sky{opacity:.17}html.mo #stars{opacity:.35}
 #stars i{position:absolute;border-radius:50%;background:#f4f8ff}
 body>main>footer{color:#17303c;font-weight:600;opacity:.95}
 </style><script>if(window.gsap&&location.hash!="#menu"&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("intro","gs")</script></head><body>

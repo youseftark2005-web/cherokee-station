@@ -1,5 +1,5 @@
 /* the newest version always comes from the internet first, so price changes show at once; the saved copy is only for when there is no connection */
-const V="cherokee-f55f9f1213",LIB="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+const V="cherokee-3c0582ff30",LIB="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
  CORE=["./","ramadan.html","eid.html","menu.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(async c=>{await c.addAll(CORE.map(u=>new Request(u,{cache:"reload"})));try{await c.add(new Request(LIB,{mode:"cors",credentials:"omit"}))}catch{}await self.skipWaiting()})));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("cherokee-")&&n!=V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
